@@ -8,9 +8,9 @@
     "orientation": "portrait",
     "icons": [
         {
-            "src": "/logo-icon-gold-black-bg.png",
+            "src": "/apple-touch-icon.jpg",
             "sizes": "1024x1024",
-            "type": "image/png",
+            "type": "image/jpeg",
             "purpose": "any maskable"
         }
     ]

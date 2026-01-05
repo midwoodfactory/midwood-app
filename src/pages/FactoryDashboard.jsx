@@ -120,12 +120,13 @@ const DashboardContent = () => {
                 </Link>
             </div>
 
-            <div className="flex h-[calc(100vh-145px)]">
+            {/* Responsive Container: Stack on mobile, Side-by-side on desktop */}
+            <div className="flex flex-col md:flex-row h-[calc(100vh-145px)] overflow-hidden">
                 {/* MODE: ORDERS */}
                 {activeTab === 'orders' && (
                     <>
                         {/* Sidebar: Order List */}
-                        <div className="w-1/3 border-r border-white/10 overflow-y-auto bg-black/50">
+                        <div className="w-full md:w-1/3 h-1/3 md:h-full border-b md:border-b-0 md:border-r border-white/10 overflow-y-auto bg-black/50">
                             <div className="p-6">
                                 <div className="flex justify-between items-center mb-6">
                                     <h2 className="text-sm uppercase tracking-widest text-gray-500">Pedidos Activos</h2>
@@ -185,14 +186,14 @@ const DashboardContent = () => {
                         </div>
 
                         {/* Main: Order Details & QR */}
-                        <div className="w-2/3 bg-gray-800 p-8 overflow-y-auto flex items-center justify-center">
+                        <div className="w-full md:w-2/3 h-2/3 md:h-full bg-gray-800 p-4 md:p-8 overflow-y-auto flex items-center justify-center">
                             {selectedOrder ? (
-                                <div className="bg-black p-8 rounded-xl border border-white/10 max-w-2xl w-full text-center">
-                                    <h2 className="text-3xl text-gold font-serif mb-2">{selectedOrder.model}</h2>
-                                    <p className="text-gray-400 mb-8">Cliente: {selectedOrder.client} | ID: {selectedOrder.id}</p>
+                                <div className="bg-black p-6 md:p-8 rounded-xl border border-white/10 max-w-2xl w-full text-center">
+                                    <h2 className="text-2xl md:text-3xl text-gold font-serif mb-2">{selectedOrder.model}</h2>
+                                    <p className="text-gray-400 mb-8 text-sm md:text-base">Cliente: {selectedOrder.client} | ID: {selectedOrder.id}</p>
 
-                                    <div className="grid grid-cols-2 gap-12 mb-8">
-                                        <div className="text-left">
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-8">
+                                        <div className="text-left order-2 md:order-1">
                                             <label className="block text-xs uppercase tracking-widest text-gray-500 mb-2">Estado Actual</label>
                                             <select
                                                 value={selectedOrder.stage}
@@ -212,7 +213,7 @@ const DashboardContent = () => {
                                             </p>
                                         </div>
 
-                                        <div className="flex flex-col items-center justify-center bg-white p-4 rounded-lg">
+                                        <div className="flex flex-col items-center justify-center bg-white p-4 rounded-lg order-1 md:order-2">
                                             {/* We need to dynamically import QRCode or pass it if possible. 
                                                 Since we can't import inside render, we assume it's imported at top.
                                                 WAIT: I need to add the import statement at the top of the file!
@@ -251,7 +252,7 @@ const DashboardContent = () => {
                 {activeTab === 'blueprints' && (
                     <>
                         {/* Sidebar / List */}
-                        <div className="w-1/3 border-r border-white/10 overflow-y-auto bg-black/50">
+                        <div className="w-full md:w-1/3 h-1/3 md:h-full border-b md:border-b-0 md:border-r border-white/10 overflow-y-auto bg-black/50">
                             <div className="p-6">
                                 <h2 className="text-sm uppercase tracking-widest text-gray-500 mb-4">Catálogo de Planos</h2>
                                 <div className="space-y-2">
@@ -276,17 +277,17 @@ const DashboardContent = () => {
                         </div>
 
                         {/* Main Content / Plan Viewer */}
-                        <div className="w-2/3 bg-gray-800 p-8 overflow-y-auto relative">
+                        <div className="w-full md:w-2/3 h-2/3 md:h-full bg-gray-800 p-4 md:p-8 overflow-y-auto relative">
                             {selectedPlan ? (
                                 <div className="max-w-4xl mx-auto">
-                                    <h2 className="text-3xl font-serif mb-2">{selectedPlan.name}</h2>
-                                    <p className="text-gold mb-8">Especificaciones Técnicas y Planos de Corte</p>
+                                    <h2 className="text-2xl md:text-3xl font-serif mb-2">{selectedPlan.name}</h2>
+                                    <p className="text-gold mb-8 text-sm md:text-base">Especificaciones Técnicas y Planos de Corte</p>
 
                                     <div className="bg-white p-2 rounded shadow-2xl mb-8">
                                         <img src={selectedPlan.plans} alt={`Plano ${selectedPlan.name}`} className="w-full" />
                                     </div>
 
-                                    <div className="grid grid-cols-2 gap-6">
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                         <div className="bg-black/40 p-6 rounded border border-white/5">
                                             <h3 className="text-lg font-bold mb-4">Lista de Materiales</h3>
                                             <ul className="text-sm text-gray-300 space-y-2 list-disc list-inside">
