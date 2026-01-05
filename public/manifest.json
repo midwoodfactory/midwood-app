@@ -8,7 +8,7 @@
     "orientation": "portrait",
     "icons": [
         {
-            "src": "/pwa-icon.png",
+            "src": "/logo-icon-gold-black-bg.png",
             "sizes": "1024x1024",
             "type": "image/png",
             "purpose": "any maskable"
