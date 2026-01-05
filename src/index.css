@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-gold: #c6a87c;
+  --color-gold-hover: #e0c296;
+  --color-dark: #0a0a0a;
+  --color-dark-soft: #1a1a1a;
+  --color-gray: #888888;
+  --font-sans: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+body {
+  background-color: var(--color-dark);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+}
+
+.text-gold {
+  color: var(--color-gold);
+}
+
+.bg-gold {
+  background-color: var(--color-gold);
+}
+
+.border-gold {
+  border-color: var(--color-gold);
+}
+
+.hover\:text-gold-hover:hover {
+  color: var(--color-gold-hover);
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-white text-black font-semibold uppercase tracking-wider transition-all duration-300 hover:bg-gray-200;
+}
+
+.btn-outline {
+  @apply px-6 py-3 border border-white text-white font-semibold uppercase tracking-wider transition-all duration-300 hover:bg-white hover:text-black;
+}
+
+/* Collection Backgrounds */
+.bg-kyoto {
+  background-color: #1a1a1a;
+  background-image: radial-gradient(#333 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.bg-parisiean {
+  background-color: #12100e;
+  background-image: linear-gradient(30deg, #2a241c 12%, transparent 12.5%, transparent 87%, #2a241c 87.5%, #2a241c),
+    linear-gradient(150deg, #2a241c 12%, transparent 12.5%, transparent 87%, #2a241c 87.5%, #2a241c),
+    linear-gradient(30deg, #2a241c 12%, transparent 12.5%, transparent 87%, #2a241c 87.5%, #2a241c),
+    linear-gradient(150deg, #2a241c 12%, transparent 12.5%, transparent 87%, #2a241c 87.5%, #2a241c),
+    linear-gradient(60deg, #2a241c77 25%, transparent 25.5%, transparent 75%, #2a241c77 75%, #2a241c77),
+    linear-gradient(60deg, #2a241c77 25%, transparent 25.5%, transparent 75%, #2a241c77 75%, #2a241c77);
+  background-size: 40px 70px;
+  background-position: 0 0, 0 0, 20px 35px, 20px 35px, 0 0, 20px 35px;
+}
+
+.bg-milano {
+  background-color: #050505;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.bg-soho {
+  background-color: #222;
+  background-image: linear-gradient(45deg, #111 25%, transparent 25%, transparent 75%, #111 75%, #111),
+    linear-gradient(45deg, #111 25%, transparent 25%, transparent 75%, #111 75%, #111);
+  background-position: 0 0, 10px 10px;
+  background-size: 20px 20px;
+}

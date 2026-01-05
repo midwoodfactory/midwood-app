@@ -1,0 +1,110 @@
+[
+  {
+    "id": "kyoto-haiku",
+    "name": "Haiku Bench",
+    "collection": "Kyoto Zen",
+    "description": "Banco minimalista con asiento flotante de madera clara sobre estructura geométrica negra.",
+    "price": 450000,
+    "image": "/assets/haiku_bench_v3_1767344227909.png",
+    "plans": "/assets/plans/haiku_bench_plan_es_1767386249791.png"
+  },
+  {
+    "id": "kyoto-nara",
+    "name": "Nara Coffee Table",
+    "collection": "Kyoto Zen",
+    "description": "Mesa de centro baja inspirada en la arquitectura de templos japoneses.",
+    "price": 520000,
+    "image": "/assets/nara_coffee_table_1767346250310.png",
+    "plans": "/assets/plans/nara_coffee_plan_es_1767386265072.png"
+  },
+  {
+    "id": "kyoto-enso",
+    "name": "Ensō Side Table",
+    "collection": "Kyoto Zen",
+    "description": "Mesa lateral circular que representa la elegancia y el ciclo infinito.",
+    "price": 280000,
+    "image": "/assets/enso_side_table_1767383690332.png",
+    "plans": "/assets/plans/enso_side_plan_es_1767386278531.png"
+  },
+  {
+    "id": "parisian-versailles",
+    "name": "Versailles Vanity",
+    "collection": "Parisian Époque",
+    "description": "Escriborio de tocador con estructura dorada estilo Art Deco y acabados en nogal.",
+    "price": 850000,
+    "image": "/assets/versailles_vanity_v4_1767346236887.png",
+    "plans": "/assets/plans/versailles_vanity_plan_es_1767386291911.png"
+  },
+  {
+    "id": "parisian-tuileries",
+    "name": "Tuileries Console",
+    "collection": "Parisian Époque",
+    "description": "Consola de entrada refinada con líneas doradas y superficie de mármol sintético.",
+    "price": 620000,
+    "image": "/assets/tuileries_console_1767383661279.png",
+    "plans": "/assets/plans/tuileries_console_plan_es_1767386306172.png"
+  },
+  {
+    "id": "parisian-vendome",
+    "name": "Vendôme Nightstand",
+    "collection": "Parisian Époque",
+    "description": "Mesa de luz compacta con detalles metálicos intrincados.",
+    "price": 340000,
+    "image": "/assets/vendome_nightstand_1767383675651.png",
+    "plans": "/assets/plans/vendome_nightstand_plan_es_1767386319589.png"
+  },
+  {
+    "id": "milano-orbit",
+    "name": "Orbit Desk",
+    "collection": "Milano Vortex",
+    "description": "Escritorio vanguardista con patas en Z asimétricas y acabado laqueado brillante.",
+    "price": 780000,
+    "image": "/assets/milano_orbit_desk_1767343260469.png",
+    "plans": "/assets/plans/milano_orbit_plan_es_1767386347874.png"
+  },
+  {
+    "id": "milano-nebula",
+    "name": "Nebula TV Stand",
+    "collection": "Milano Vortex",
+    "description": "Mueble de TV bajo con gestión de cables oculta y estética futurista.",
+    "price": 890000,
+    "image": "/assets/milano_nebula_tv_1767343274354.png",
+    "plans": "/assets/plans/milano_nebula_plan_es_1767386360283.png"
+  },
+  {
+    "id": "milano-cosmos",
+    "name": "Cosmos Bookshelf",
+    "collection": "Milano Vortex",
+    "description": "Estantería modular con soportes laterales de acrílico invisible para sostener libros sin ocultarlos.",
+    "price": 950000,
+    "image": "/assets/cosmos_shelf_v4.png",
+    "plans": "/assets/plans/cosmos_shelf_plan_es_1767386373241.png"
+  },
+  {
+    "id": "soho-factory",
+    "name": "Factory Table",
+    "collection": "SoHo Industrial",
+    "description": "Mesa de comedor robusta con patas en X y madera de Quebracho recuperada.",
+    "price": 1200000,
+    "image": "/assets/soho_factory_table_v2_1767344258974.png",
+    "plans": "/assets/plans/soho_factory_plan_es_1767386394912.png"
+  },
+  {
+    "id": "soho-draftsman",
+    "name": "Draftsman Desk",
+    "collection": "SoHo Industrial",
+    "description": "Escritorio industrial con alzada integrada y lámparas de estilo taller.",
+    "price": 920000,
+    "image": "/assets/soho_draftsman_desk_v2_1767344273586.png",
+    "plans": "/assets/plans/draftsman_desk_plan_es_1767386423928.png"
+  },
+  {
+    "id": "soho-dockside",
+    "name": "Dockside Console",
+    "collection": "SoHo Industrial",
+    "description": "Consola de TV Heavy Duty con malla metálica y ruedas industriales.",
+    "price": 850000,
+    "image": "/assets/dockside_console_1767346294920.png",
+    "plans": "/assets/plans/dockside_console_plan_es_1767386409208.png"
+  }
+]
